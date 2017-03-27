@@ -17,3 +17,7 @@ Chapter 3:
     5.%bookmark 可用于定义一个书签保存常用目录。%cd 可以使用书签。-b可用于覆写书签、-l用于列出所有书签。
     6.%debug 在错误之后调用调试器。%pdb可以让IPython在错误后自动打开调试器。
     7.两个实用的调试函数：set_trace、debug
+    8.%time\%timeit 变量名 = 语句，能测试执行时间，后者多次执行求出精确平均数
+    9.%prun可以测试语句调用的各个函数时间，%run类似于cprofile，但可以在IPython里执行。在line_profiler小型库里有%lprun，可以测试语句哪些函数，通用格式为：%lprun -f func1 -f func2 statement_to_profile，一般用于微观测试，前者用于宏观测试
+    10.用reload(some_lib)和dreload(some_lib)来重新加载some_lib及其所有依赖项
+    11.class里可以定义_repr_(obj)，输出会更加好
