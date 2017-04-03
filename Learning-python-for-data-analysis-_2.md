@@ -11,4 +11,13 @@ Ch4:学习Numpy
     10.花式索引，传入整数数组来获取特定顺序的元素，传入两个可分别代表行和列坐标(注意不是得到一个矩形区域，而是得到一些)，花式索引是复制不是视图
     11.数组的T属性是转置
     12.通用函数：sqrt\exp\add\maximum
-    13np.where(y, x, z)是x if y else z的矢量版
+    13.np.where(y, x, z)是x if y else z的矢量版
+    14.各种数学统计方法：sum、mean、std标准差、var方差、min、max、argmin最小值索引、argmax、cumsum(an的求和，Sn)、cumprod(an的求积)
+    15.sum可用于布尔型数组求和，例如：(arr > 0).sum()
+    16.any(有一个True)、all(全部True)可用于生成布尔型数组
+    17.arr.sort会对其进行排序，np.sort返回已排序的副本，不会对其本身排序
+    18.np.unique()返回一维数组的唯一值，in1d(x,y)返回x元素是否包含在y里的布尔数组，还有并集交集等等集合运算
+    19.np.save("", arr)可以将数组以二进制方式保存入np文件，np.savez("",key)可以将多个数组通过关键字方式存入文件，np.load()可以读取文件里的数组
+    20.np.loadtxt("", delimiter = '')可以将文本文件里的数据用特定分隔符读取，np.savetxt相反，genfromtxt面向结构化数组和缺失数据处理
+    21.x.dot(y) = np.dot(x, y)，返回矩阵的乘积，numpy.linalg里还有许多线性代数运算方法
+    22.np.random.normal(size=(n，m))会得到一个n*m正态分布的数组
