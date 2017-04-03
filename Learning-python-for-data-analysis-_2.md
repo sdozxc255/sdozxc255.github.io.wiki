@@ -21,3 +21,4 @@ Ch4:学习Numpy
     20.np.loadtxt("", delimiter = '')可以将文本文件里的数据用特定分隔符读取，np.savetxt相反，genfromtxt面向结构化数组和缺失数据处理
     21.x.dot(y) = np.dot(x, y)，返回矩阵的乘积，numpy.linalg里还有许多线性代数运算方法
     22.np.random.normal(size=(n，m))会得到一个n*m正态分布的数组
+    23.np.abs()是绝对值
