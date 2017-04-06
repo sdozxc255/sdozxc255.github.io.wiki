@@ -16,4 +16,4 @@ Ch5：学习pandas
     15.reindex(列表，method = '')，ffill或pad为前向填充值，bfill或backfill为后向填充值
     16.reindex(index = ……，(method),columns = ……，(method))可以重新赋值索引，如果仅传入一个序列，会重新索引行，reindex还有limit、level、copy参数
     17.DataFrame的ix属性可以方便的重新索引，例：frame.ix(……，……)，前为行，后为列
-    18.Series.drop(key)可以通过key删除一个或多个轴，DataFrame也是，返回的是副本
+    18.Series.drop(key，axis)可以通过key删除一个或多个轴，DataFrame也是，返回的是副本，不输入axis则默认0
